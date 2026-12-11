@@ -3,6 +3,40 @@ title: "Past Schedules"
 description: "Archived meeting schedules from previous semesters."
 ---
 
+### Fall 2026 Schedule
+
+#### Meetings
+
+Week | Date | Topic | Notes
+:-:| :-----: | :-------------: | :---:
+ 1 | Aug. 25 | Introduction to the Club & CTF Basics | Week after classes start. Club overview, team roles, and a beginner CTF covering CS/security basics. (Location: Harbor Walk East 105F)
+ 2 | Aug. 27 | Introduction to Cyber Competitions | How team defense competitions work, with team structure and roles.
+ 3 | Sep. 1 | Virtualization & Introduction to the Command Line | Linux command line basics and setting up VMs; practice with OverTheWire.
+ 4 | Sep. 3 | Understanding File Systems | Command line practice on the club range; comparing Linux and Windows file systems.
+ 5 | Sep. 8 | Remote Access Basics: SSH & RDP | SSH and RDP fundamentals, how remote access works, and its vulnerabilities.
+ 6 | Sep. 10 | Basic Networking & Communication | IP addressing, subnets, and network mapping with nmap and Wireshark.
+ 7 | Sep. 15 | Operating System Permissions & Access Control, and Guest Speaker Isaiah Stapleton | User accounts, groups, sudo, and file permissions on Linux and Windows.
+ 8 | Sep. 17 | Basic Host Hardening | Reviewing accounts and locking down permissions on practice hosts.
+ 9 | Sep. 22 | System Services, Background Processes, and Guest Speaker Ryan Hays | Windows services, registry, and Linux processes, plus guest speaker Ryan Hays.
+ 10 | Sep. 24 | Finding Unwanted Processes | Hunting simple backdoors and unauthorized scheduled tasks on the range.
+ 11 | Sep. 29 | Network Monitoring & Traffic Basics | Packet structures and protocol headers using tcpdump.
+ 12 | Oct. 1 | Analyzing Traffic for Incidents | Using Wireshark to spot unencrypted credentials and scan signatures.
+ 13 | Oct. 6 | SIEM Logs & How to Use Them | Learning how to read and search SIEM logs, with sample logs to work through.
+ 14 | Oct. 8 | DNS: Basics, Auditing & Configuration Check | How DNS resolution works; setting up a local DNS server; reviewing domain controller configs and fixing common DNS misconfigurations.
+ — | Oct. 13 | No meeting (Fall break) | -
+ 15 | Oct. 15 | Mid-Semester Practice Simulation | Short practice run: setup, defend, and review, with help from alumni.
+ 16 | Oct. 20 | Introduction to Active Directory & Policy Controls | Why orgs centralize user management: Windows Server domains, OUs, and trusts; using Group Policy Objects to apply security settings across systems.
+ 17 | Oct. 22 | Club Movie Night: The Amateur | Screening The Amateur, starring Rami Malek. Snacks, beverages, and club merch provided.
+ 18 | Oct. 27 | Web & Database Server Setup | Installing Apache/Nginx and connecting a SQL database backend.
+ 19 | Oct. 29 | Application Security & Log Review | Locking down the web/DB setup and checking logs for irregular entries.
+ 20 | Nov. 3 | No Meeting: Election Day | No club meeting tonight. Go vote! Find your polling place and bring a valid photo ID.
+ 21 | Nov. 5 | The Bugs That Broke October | A certificate authority's private key that was the number 4, plus PHP2Shell and Broccoli2Shell. No security background needed.
+ 22 | Nov. 10 | Kali Linux Tools: A Practical Guide | 28 tools across Kali's 14 categories, from recon and web testing to forensics and reporting. No experience needed.
+ 23 | Nov. 12 | Using Scripts for Configuration Checks | Running verification scripts across range hosts to catch unauthorized changes.
+ 24 | Nov. 17 | System Backups & Recovery Planning | Backup strategies, system snapshots, and recovery planning.
+ 25 | Nov. 19 | System Recovery Practice | Incident response exercise: restoring services from backups.
+ 26 | Nov. 24 | Competition Workflow & Communication | How teams prioritize tasks and track changes under time pressure.
+ — | Nov. 26 | No meeting (Thanksgiving) | -
 
 ### Fall 2023 Schedule
 

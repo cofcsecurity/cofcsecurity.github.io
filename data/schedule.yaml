@@ -1,228 +1,211 @@
-semester: "Fall 2026"
+semester: "Spring 2027"
 location: "Simons Center for the Arts, Room 281"
 meetings:
   - week: 1
-    location: "Harbor Walk East 105F"
     day: "Tuesday"
-    date: 2026-08-25
+    date: 2027-01-12
     start: "17:30"
     end: "19:30"
-    topic: "Introduction to the Club & CTF Basics"
-    notes: "Week after classes start. Club overview, team roles, and a beginner CTF covering CS/security basics."
-    slides: "slides/01-introduction.pptx"
+    topic: "Welcome Back: Spring Kickoff & Range Tour"
+    notes: "Club overview, spring roadmap (SECCDC qualifier in February, PCDC Apr 10-12), competition signup and team roles, and a tour of the improved cyber range."
   - week: 2
     day: "Thursday"
-    date: 2026-08-27
+    date: 2027-01-14
     start: "17:30"
     end: "19:30"
-    topic: "Introduction to Cyber Competitions"
-    notes: "How team defense competitions work, with team structure and roles."
-    slides: "slides/02-competitions.pptx"
+    topic: "Ask Anything, Break Anything"
+    notes: "Open exploration on the club range: start from a foothold and an IP range, map what's out there, and break whatever you like. The range is disposable — all questions welcome."
   - week: 3
     day: "Tuesday"
-    date: 2026-09-01
+    date: 2027-01-19
     start: "17:30"
     end: "19:30"
-    topic: "Virtualization & Introduction to the Command Line"
-    notes: "Linux command line basics and setting up VMs; practice with OverTheWire."
-    slides: "slides/03-virtualization.pptx"
+    topic: "Python for Security I"
+    notes: "Scripting basics with security exercises: parsing logs, checking ports, and automating the boring parts."
   - week: 4
     day: "Thursday"
-    date: 2026-09-03
+    date: 2027-01-21
     start: "17:30"
     end: "19:30"
-    topic: "Understanding File Systems"
-    notes: "Command line practice on the club range; comparing Linux and Windows file systems."
-    slides: "slides/04-file-systems.pptx"
+    topic: "SECCDC Qualifier 101"
+    notes: "Format, scoring, and the blue-team packet SECCDC sends before the event; review of the fall practice simulation; team roster and captains."
   - week: 5
     day: "Tuesday"
-    date: 2026-09-08
+    date: 2027-01-26
     start: "17:30"
     end: "19:30"
-    topic: "Remote Access Basics: SSH & RDP"
-    notes: "SSH and RDP fundamentals, how remote access works, and its vulnerabilities."
-    slides: "slides/05-remote-access.pptx"
+    topic: "Git & Defender Scripting"
+    notes: "Version control and collaborative workflow, plus automated configuration checks across range hosts."
   - week: 6
     day: "Thursday"
-    date: 2026-09-10
+    date: 2027-01-28
     start: "17:30"
     end: "19:30"
-    topic: "Basic Networking & Communication"
-    notes: "IP addressing, subnets, and network mapping with nmap and Wireshark."
-    slides: "slides/06-computer-networks.pptx"
+    topic: "Hardening Sprint"
+    notes: "Timed hardening of range hosts — accounts, services, permissions — scored CCDC-style."
   - week: 7
     day: "Tuesday"
-    date: 2026-09-15
+    date: 2027-02-02
     start: "17:30"
     end: "19:30"
-    topic: "Operating System Permissions & Access Control, and Guest Speaker Isaiah Stapleton"
-    notes: "User accounts, groups, sudo, and file permissions on Linux and Windows."
-    slides: "slides/07-access-control.pptx"
+    topic: "Core Services Lab: DNS, Web & Mail"
+    notes: "Stand up and lock down the services CCDC teams defend most, on the club range, timed."
   - week: 8
     day: "Thursday"
-    date: 2026-09-17
+    date: 2027-02-04
     start: "17:30"
     end: "19:30"
-    topic: "Basic Host Hardening"
-    notes: "Reviewing accounts and locking down permissions on practice hosts."
-    slides: "slides/08-basic-hardening.pptx"
+    topic: "Incident Response Drill"
+    notes: "Detect, contain, and recover from a simulated intrusion on the range while working helpdesk tickets under time pressure."
+  # Flex week: SECCDC qualifier date TBA (pattern says first or second weekend of February).
+  # If the qualifier lands Feb 6-7, weeks 9-10 below are correct as written.
+  # If it lands Feb 13-14, change week 9 topic to "SECCDC Final Prep: Mini Mock Scenario"
+  # and week 10 to "SECCDC Final Prep & Logistics".
   - week: 9
     day: "Tuesday"
-    date: 2026-09-22
+    date: 2027-02-09
     start: "17:30"
     end: "19:30"
-    topic: "System Services, Background Processes, and Guest Speaker Ryan Hays"
-    notes: "Windows services, registry, and Linux processes, plus guest speaker Ryan Hays."
-    slides: "slides/09-background-processes.pptx"
+    topic: "SECCDC Debrief & Lessons Learned"
+    notes: "Team review of the SECCDC qualifier — what worked, what didn't, and what carries into PCDC prep. Qualifier date TBA (early February); if it lands Feb 13-14, this session becomes final prep instead."
   - week: 10
     day: "Thursday"
-    date: 2026-09-24
+    date: 2027-02-11
     start: "17:30"
     end: "19:30"
-    topic: "Finding Unwanted Processes"
-    notes: "Hunting simple backdoors and unauthorized scheduled tasks on the range."
-    slides: "slides/10-unwanted-processes.pptx"
+    topic: "Open Range Session"
+    notes: "New targets and services on the club range. If the SECCDC qualifier is this weekend, this becomes final prep and team logistics instead."
   - week: 11
     day: "Tuesday"
-    date: 2026-09-29
+    date: 2027-02-16
     start: "17:30"
     end: "19:30"
-    topic: "Network Monitoring & Traffic Basics"
-    notes: "Packet structures and protocol headers using tcpdump."
-    slides: "slides/11-network-monitoring.pptx"
+    topic: "Web Application Security Lab"
+    notes: "Attack and defend a web/database stack on the range, building on the fall web & DB server setup."
   - week: 12
     day: "Thursday"
-    date: 2026-10-01
+    date: 2027-02-18
     start: "17:30"
     end: "19:30"
-    topic: "Analyzing Traffic for Incidents"
-    notes: "Using Wireshark to spot unencrypted credentials and scan signatures."
-    slides: "slides/12-analyzing-traffic.pptx"
+    topic: "Monitoring & Detection on the Range"
+    notes: "SIEM and EDR in practice: spotting intrusions live on the club range, building on the fall SIEM week."
   - week: 13
     day: "Tuesday"
-    date: 2026-10-06
+    date: 2027-02-23
     start: "17:30"
     end: "19:30"
-    topic: "SIEM Logs & How to Use Them"
-    notes: "Learning how to read and search SIEM logs, with sample logs to work through."
+    topic: "Python Security Tool Build"
+    notes: "Team project kickoff: build a small security tool for the club — log analyzer, port scanner, or hardening checker. Worked async between meetings, demoed Mar 23."
   - week: 14
     day: "Thursday"
-    date: 2026-10-08
+    date: 2027-02-25
     start: "17:30"
     end: "19:30"
-    topic: "DNS: Basics, Auditing & Configuration Check"
-    notes: "How DNS resolution works; setting up a local DNS server; reviewing domain controller configs and fixing common DNS misconfigurations."
-    slides:
-      - label: "DNS Basics"
-        file: "slides/13-dns.pptx"
-      - label: "DNS Auditing"
-        file: "slides/14-dns-auditing.pptx"
+    topic: "Shell Automation for Defenders"
+    notes: "Bash and PowerShell for defenders: configuration checks and log collection across hosts. Expect a smaller crowd — Express I finals this week."
   - day: "Tuesday"
-    date: 2026-10-13
+    date: 2027-03-02
     skipped: true
-    notes: "No meeting (Fall break)"
-  - week: 15
-    day: "Thursday"
-    date: 2026-10-15
-    start: "17:30"
-    end: "19:30"
-    topic: "Mid-Semester Practice Simulation"
-    notes: "Short practice run: setup, defend, and review, with help from alumni."
-    slides: "slides/15-mid-semester-sim.pptx"
-  - week: 16
-    day: "Tuesday"
-    date: 2026-10-20
-    start: "17:30"
-    end: "19:30"
-    topic: "Introduction to Active Directory & Policy Controls"
-    notes: "Why orgs centralize user management: Windows Server domains, OUs, and trusts; using Group Policy Objects to apply security settings across systems."
-    slides:
-      - label: "Intro to AD"
-        file: "slides/16-intro-ad.pptx"
-      - label: "AD Policy Controls"
-        file: "slides/17-ad-policy.pptx"
-  - week: 17
-    day: "Thursday"
-    date: 2026-10-22
-    start: "17:30"
-    end: "19:30"
-    topic: "Club Movie Night: The Amateur"
-    notes: "Screening The Amateur, starring Rami Malek. Snacks, beverages, and club merch provided."
-  - week: 18
-    day: "Tuesday"
-    date: 2026-10-27
-    start: "17:30"
-    end: "19:30"
-    topic: "Web & Database Server Setup"
-    notes: "Installing Apache/Nginx and connecting a SQL database backend."
-    slides: "slides/18-web-db-setup.pptx"
-  - week: 19
-    day: "Thursday"
-    date: 2026-10-29
-    start: "17:30"
-    end: "19:30"
-    topic: "Application Security & Log Review"
-    notes: "Locking down the web/DB setup and checking logs for irregular entries."
-    slides: "slides/19-appsec-logs.pptx"
-  - week: 20
-    day: "Tuesday"
-    date: 2026-11-03
-    start: "17:30"
-    end: "19:30"
-    topic: "No Meeting: Election Day"
-    notes: "No club meeting tonight. Go vote! Find your polling place and bring a valid photo ID."
-  - week: 21
-    day: "Thursday"
-    date: 2026-11-05
-    start: "17:30"
-    end: "19:30"
-    topic: "The Bugs That Broke October"
-    notes: "A certificate authority's private key that was the number 4, plus PHP2Shell and Broccoli2Shell. No security background needed."
-    slides: "slides/21-bugs-that-broke-october.pptx"
-  - week: 22
-    day: "Tuesday"
-    date: 2026-11-10
-    start: "17:30"
-    end: "19:30"
-    topic: "Kali Linux Tools: A Practical Guide"
-    notes: "28 tools across Kali's 14 categories, from recon and web testing to forensics and reporting. No experience needed."
-    slides:
-      - label: "Slides"
-        file: "slides/22-kali-tools.pptx"
-      - label: "Cheat sheets (.zip)"
-        file: "files/kali-cheat-sheets.zip"
-  - week: 23
-    day: "Thursday"
-    date: 2026-11-12
-    start: "17:30"
-    end: "19:30"
-    topic: "Using Scripts for Configuration Checks"
-    notes: "Running verification scripts across range hosts to catch unauthorized changes."
-    slides: "slides/23-config-checks.pptx"
-  - week: 24
-    day: "Tuesday"
-    date: 2026-11-17
-    start: "17:30"
-    end: "19:30"
-    topic: "System Backups & Recovery Planning"
-    notes: "Backup strategies, system snapshots, and recovery planning."
-    slides: "slides/24-backups-recovery.pptx"
-  - week: 25
-    day: "Thursday"
-    date: 2026-11-19
-    start: "17:30"
-    end: "19:30"
-    topic: "System Recovery Practice"
-    notes: "Incident response exercise: restoring services from backups."
-  - week: 26
-    day: "Tuesday"
-    date: 2026-11-24
-    start: "17:30"
-    end: "19:30"
-    topic: "Competition Workflow & Communication"
-    notes: "How teams prioritize tasks and track changes under time pressure."
-    slides: "slides/26-competition-workflow.pptx"
+    notes: "No meeting (Spring break)"
   - day: "Thursday"
-    date: 2026-11-26
+    date: 2027-03-04
     skipped: true
-    notes: "No meeting (Thanksgiving)"
+    notes: "No meeting (Spring break)"
+  - week: 15
+    day: "Tuesday"
+    date: 2027-03-09
+    start: "17:30"
+    end: "19:30"
+    topic: "PCDC Prep Kickoff"
+    notes: "Roster and goals for PCDC (Apr 10-12 at Trident Technical College, North Charleston); rebuild the range baseline and the automation scripts from January."
+  - week: 16
+    day: "Thursday"
+    date: 2027-03-11
+    start: "17:30"
+    end: "19:30"
+    topic: "Ask Anything, Break Anything II"
+    notes: "New scenarios on the club range — open exploration, all questions welcome."
+  - week: 17
+    day: "Tuesday"
+    date: 2027-03-16
+    start: "17:30"
+    end: "19:30"
+    topic: "Active Directory Security Deep-Dive"
+    notes: "Attack paths, GPO auditing, and tiered administration on the range, building on the fall AD intro."
+  - week: 18
+    day: "Thursday"
+    date: 2027-03-18
+    start: "17:30"
+    end: "19:30"
+    topic: "Forensics Lab"
+    notes: "Triaging a compromised range host: logs, memory, and timeline analysis."
+  - week: 19
+    day: "Tuesday"
+    date: 2027-03-23
+    start: "17:30"
+    end: "19:30"
+    topic: "Security Tool Demo & Retro"
+    notes: "Teams demo the tools built since the Feb 23 kickoff; retro on what worked and what didn't."
+  - week: 20
+    day: "Thursday"
+    date: 2027-03-25
+    start: "17:30"
+    end: "19:30"
+    topic: "OSINT & Threat Intel Fundamentals"
+    notes: "Open-source intelligence and threat intelligence basics. No experience needed."
+  - week: 21
+    day: "Tuesday"
+    date: 2027-03-30
+    start: "17:30"
+    end: "19:30"
+    topic: "Mock CCDC I: Setup Phase"
+    notes: "Full practice run on the range: harden, configure, and document under time pressure."
+  - week: 22
+    day: "Thursday"
+    date: 2027-04-01
+    start: "17:30"
+    end: "19:30"
+    topic: "Mock CCDC II: Defense Phase"
+    notes: "Defend the network, respond to tickets, and hunt intrusions, with alumni reviewers."
+  - week: 23
+    day: "Tuesday"
+    date: 2027-04-06
+    start: "17:30"
+    end: "19:30"
+    topic: "Mock Post-Mortem & Lane Sessions"
+    notes: "Review the mock results, then pick a lane: hardening, forensics, or red team."
+  - week: 24
+    day: "Thursday"
+    date: 2027-04-08
+    start: "17:30"
+    end: "19:30"
+    topic: "Final Prep & PCDC Logistics"
+    notes: "Last prep before PCDC: travel to Trident Technical College, schedule, and checklist. PCDC runs Apr 10-12; colleges compete Sun Apr 11. Collegiate HackWarz Sat Apr 10."
+  - week: 25
+    day: "Tuesday"
+    date: 2027-04-13
+    start: "17:30"
+    end: "19:30"
+    topic: "PCDC Debrief"
+    notes: "What worked, what didn't, and lessons for next season."
+  - week: 26
+    day: "Thursday"
+    date: 2027-04-15
+    start: "17:30"
+    end: "19:30"
+    topic: "Guest Speaker & Club Social"
+    notes: "Industry or alumni guest speaker, continuing the fall speaker tradition; casual social afterward."
+  - week: 27
+    day: "Tuesday"
+    date: 2027-04-20
+    start: "17:30"
+    end: "19:30"
+    topic: "End-of-Year Wrap"
+    notes: "Semester retrospective, officer handoff, and plans for fall 2027."
+  - week: 28
+    day: "Thursday"
+    date: 2027-04-22
+    start: "17:30"
+    end: "19:30"
+    topic: "Farewell Social & Range Free-Play"
+    notes: "Last meeting of the spring semester — social, snacks, and open range time. Classes end Apr 26."
