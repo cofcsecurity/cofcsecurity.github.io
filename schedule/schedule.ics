@@ -8,237 +8,255 @@ X-WR-TIMEZONE:America/New_York
 COLOR:#2F9E91
 X-APPLE-CALENDAR-COLOR:#2F9E91
 BEGIN:VEVENT
-UID:20260825-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260825T173000
-DTEND:20260825T193000
-SUMMARY:Introduction to the Club & CTF Basics
-LOCATION:Harbor Walk East 105F
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Week after classes start. Club overview, team roles, and a beginner CTF covering CS/security basics.
+UID:20270112-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270112T173000
+DTEND:20270112T193000
+SUMMARY:Welcome Back: Spring Kickoff & Range Tour
+LOCATION:Simons Center for the Arts, Room 281
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Club overview, spring roadmap (SECCDC qualifier in February, PCDC Apr 10-12), competition signup and team roles, and a tour of the improved cyber range.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260827-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260827T173000
-DTEND:20260827T193000
-SUMMARY:Introduction to Cyber Competitions
+UID:20270114-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270114T173000
+DTEND:20270114T193000
+SUMMARY:Ask Anything, Break Anything
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: How team defense competitions work, with team structure and roles.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Open exploration on the club range: start from a foothold and an IP range, map what's out there, and break whatever you like. The range is disposable — all questions welcome.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260901-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260901T173000
-DTEND:20260901T193000
-SUMMARY:Virtualization & Introduction to the Command Line
+UID:20270119-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270119T173000
+DTEND:20270119T193000
+SUMMARY:Python for Security I
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Linux command line basics and setting up VMs; practice with OverTheWire.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Scripting basics with security exercises: parsing logs, checking ports, and automating the boring parts.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260903-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260903T173000
-DTEND:20260903T193000
-SUMMARY:Understanding File Systems
+UID:20270121-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270121T173000
+DTEND:20270121T193000
+SUMMARY:SECCDC Qualifier 101
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Command line practice on the club range; comparing Linux and Windows file systems.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Format, scoring, and the blue-team packet SECCDC sends before the event; review of the fall practice simulation; team roster and captains.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260908-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260908T173000
-DTEND:20260908T193000
-SUMMARY:Remote Access Basics: SSH & RDP
+UID:20270126-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270126T173000
+DTEND:20270126T193000
+SUMMARY:Git & Defender Scripting
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: SSH and RDP fundamentals, how remote access works, and its vulnerabilities.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Version control and collaborative workflow, plus automated configuration checks across range hosts.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260910-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260910T173000
-DTEND:20260910T193000
-SUMMARY:Basic Networking & Communication
+UID:20270128-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270128T173000
+DTEND:20270128T193000
+SUMMARY:Hardening Sprint
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: IP addressing, subnets, and network mapping with nmap and Wireshark.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Timed hardening of range hosts — accounts, services, permissions — scored CCDC-style.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260915-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260915T173000
-DTEND:20260915T193000
-SUMMARY:Operating System Permissions & Access Control, and Guest Speaker Isaiah Stapleton
+UID:20270202-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270202T173000
+DTEND:20270202T193000
+SUMMARY:Core Services Lab: DNS, Web & Mail
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: User accounts, groups, sudo, and file permissions on Linux and Windows.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Stand up and lock down the services CCDC teams defend most, on the club range, timed.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260917-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260917T173000
-DTEND:20260917T193000
-SUMMARY:Basic Host Hardening
+UID:20270204-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270204T173000
+DTEND:20270204T193000
+SUMMARY:Incident Response Drill
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Reviewing accounts and locking down permissions on practice hosts.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Detect, contain, and recover from a simulated intrusion on the range while working helpdesk tickets under time pressure.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260922-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260922T173000
-DTEND:20260922T193000
-SUMMARY:System Services, Background Processes, and Guest Speaker Ryan Hays
+UID:20270209-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270209T173000
+DTEND:20270209T193000
+SUMMARY:SECCDC Debrief & Lessons Learned
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Windows services, registry, and Linux processes, plus guest speaker Ryan Hays.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Team review of the SECCDC qualifier — what worked, what didn't, and what carries into PCDC prep. Qualifier date TBA (early February); if it lands Feb 13-14, this session becomes final prep instead.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260924-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260924T173000
-DTEND:20260924T193000
-SUMMARY:Finding Unwanted Processes
+UID:20270211-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270211T173000
+DTEND:20270211T193000
+SUMMARY:Open Range Session
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Hunting simple backdoors and unauthorized scheduled tasks on the range.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: New targets and services on the club range. If the SECCDC qualifier is this weekend, this becomes final prep and team logistics instead.
 END:VEVENT
 BEGIN:VEVENT
-UID:20260929-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20260929T173000
-DTEND:20260929T193000
-SUMMARY:Network Monitoring & Traffic Basics
+UID:20270216-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270216T173000
+DTEND:20270216T193000
+SUMMARY:Web Application Security Lab
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Packet structures and protocol headers using tcpdump.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Attack and defend a web/database stack on the range, building on the fall web & DB server setup.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261001-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261001T173000
-DTEND:20261001T193000
-SUMMARY:Analyzing Traffic for Incidents
+UID:20270218-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270218T173000
+DTEND:20270218T193000
+SUMMARY:Monitoring & Detection on the Range
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Using Wireshark to spot unencrypted credentials and scan signatures.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: SIEM and EDR in practice: spotting intrusions live on the club range, building on the fall SIEM week.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261006-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261006T173000
-DTEND:20261006T193000
-SUMMARY:SIEM Logs & How to Use Them
+UID:20270223-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270223T173000
+DTEND:20270223T193000
+SUMMARY:Python Security Tool Build
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Learning how to read and search SIEM logs, with sample logs to work through.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Team project kickoff: build a small security tool for the club — log analyzer, port scanner, or hardening checker. Worked async between meetings, demoed Mar 23.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261008-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261008T173000
-DTEND:20261008T193000
-SUMMARY:DNS: Basics, Auditing & Configuration Check
+UID:20270225-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270225T173000
+DTEND:20270225T193000
+SUMMARY:Shell Automation for Defenders
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: How DNS resolution works; setting up a local DNS server; reviewing domain controller configs and fixing common DNS misconfigurations.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Bash and PowerShell for defenders: configuration checks and log collection across hosts. Expect a smaller crowd — Express I finals this week.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261015-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261015T173000
-DTEND:20261015T193000
-SUMMARY:Mid-Semester Practice Simulation
+UID:20270309-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270309T173000
+DTEND:20270309T193000
+SUMMARY:PCDC Prep Kickoff
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Short practice run: setup, defend, and review, with help from alumni.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Roster and goals for PCDC (Apr 10-12 at Trident Technical College, North Charleston); rebuild the range baseline and the automation scripts from January.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261020-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261020T173000
-DTEND:20261020T193000
-SUMMARY:Introduction to Active Directory & Policy Controls
+UID:20270311-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270311T173000
+DTEND:20270311T193000
+SUMMARY:Ask Anything, Break Anything II
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Why orgs centralize user management: Windows Server domains, OUs, and trusts; using Group Policy Objects to apply security settings across systems.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: New scenarios on the club range — open exploration, all questions welcome.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261022-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261022T173000
-DTEND:20261022T193000
-SUMMARY:Club Movie Night: The Amateur
+UID:20270316-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270316T173000
+DTEND:20270316T193000
+SUMMARY:Active Directory Security Deep-Dive
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Screening The Amateur, starring Rami Malek. Snacks, beverages, and club merch provided.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Attack paths, GPO auditing, and tiered administration on the range, building on the fall AD intro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261027-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261027T173000
-DTEND:20261027T193000
-SUMMARY:Web & Database Server Setup
+UID:20270318-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270318T173000
+DTEND:20270318T193000
+SUMMARY:Forensics Lab
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Installing Apache/Nginx and connecting a SQL database backend.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Triaging a compromised range host: logs, memory, and timeline analysis.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261029-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261029T173000
-DTEND:20261029T193000
-SUMMARY:Application Security & Log Review
+UID:20270323-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270323T173000
+DTEND:20270323T193000
+SUMMARY:Security Tool Demo & Retro
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Locking down the web/DB setup and checking logs for irregular entries.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Teams demo the tools built since the Feb 23 kickoff; retro on what worked and what didn't.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261103-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261103T173000
-DTEND:20261103T193000
-SUMMARY:No Meeting: Election Day
+UID:20270325-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270325T173000
+DTEND:20270325T193000
+SUMMARY:OSINT & Threat Intel Fundamentals
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: No club meeting tonight. Go vote! Find your polling place and bring a valid photo ID.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Open-source intelligence and threat intelligence basics. No experience needed.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261105-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261105T173000
-DTEND:20261105T193000
-SUMMARY:The Bugs That Broke October
+UID:20270330-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270330T173000
+DTEND:20270330T193000
+SUMMARY:Mock CCDC I: Setup Phase
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: A certificate authority's private key that was the number 4, plus PHP2Shell and Broccoli2Shell. No security background needed.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Full practice run on the range: harden, configure, and document under time pressure.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261110-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261110T173000
-DTEND:20261110T193000
-SUMMARY:Kali Linux Tools: A Practical Guide
+UID:20270401-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270401T173000
+DTEND:20270401T193000
+SUMMARY:Mock CCDC II: Defense Phase
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: 28 tools across Kali's 14 categories, from recon and web testing to forensics and reporting. No experience needed.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Defend the network, respond to tickets, and hunt intrusions, with alumni reviewers.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261112-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261112T173000
-DTEND:20261112T193000
-SUMMARY:Using Scripts for Configuration Checks
+UID:20270406-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270406T173000
+DTEND:20270406T193000
+SUMMARY:Mock Post-Mortem & Lane Sessions
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Running verification scripts across range hosts to catch unauthorized changes.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Review the mock results, then pick a lane: hardening, forensics, or red team.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261117-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261117T173000
-DTEND:20261117T193000
-SUMMARY:System Backups & Recovery Planning
+UID:20270408-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270408T173000
+DTEND:20270408T193000
+SUMMARY:Final Prep & PCDC Logistics
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Backup strategies, system snapshots, and recovery planning.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Last prep before PCDC: travel to Trident Technical College, schedule, and checklist. PCDC runs Apr 10-12; colleges compete Sun Apr 11. Collegiate HackWarz Sat Apr 10.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261119-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261119T173000
-DTEND:20261119T193000
-SUMMARY:System Recovery Practice
+UID:20270413-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270413T173000
+DTEND:20270413T193000
+SUMMARY:PCDC Debrief
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Incident response exercise: restoring services from backups.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: What worked, what didn't, and lessons for next season.
 END:VEVENT
 BEGIN:VEVENT
-UID:20261124-1730@cofcsecurity.github.io
-DTSTAMP:20261211T022413Z
-DTSTART:20261124T173000
-DTEND:20261124T193000
-SUMMARY:Competition Workflow & Communication
+UID:20270415-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270415T173000
+DTEND:20270415T193000
+SUMMARY:Guest Speaker & Club Social
 LOCATION:Simons Center for the Arts, Room 281
-DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: How teams prioritize tasks and track changes under time pressure.
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Industry or alumni guest speaker, continuing the fall speaker tradition; casual social afterward.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270420T173000
+DTEND:20270420T193000
+SUMMARY:End-of-Year Wrap
+LOCATION:Simons Center for the Arts, Room 281
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Semester retrospective, officer handoff, and plans for fall 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-1730@cofcsecurity.github.io
+DTSTAMP:20261211T194801Z
+DTSTART:20270422T173000
+DTEND:20270422T193000
+SUMMARY:Farewell Social & Range Free-Play
+LOCATION:Simons Center for the Arts, Room 281
+DESCRIPTION:CofC Cybersecurity Club weekly meeting.\nNotes: Last meeting of the spring semester — social, snacks, and open range time. Classes end Apr 26.
 END:VEVENT
 END:VCALENDAR
