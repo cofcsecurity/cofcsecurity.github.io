@@ -1,0 +1,226 @@
+[
+ {
+  "n": 1,
+  "dow": "Tue",
+  "date": "Jan 12",
+  "title": "Welcome Back: Spring Kickoff & Range Tour",
+  "caption": "First meeting of the spring! We're mapping out the semester — SECCDC qualifier in February, PCDC in April — and giving the improved cyber range its first public tour.",
+  "tags": "#RangeTour #CyberSecurityClub #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 2,
+  "dow": "Thu",
+  "date": "Jan 14",
+  "title": "Ask Anything, Break Anything",
+  "caption": "The range is disposable, so bring your questions and break whatever you like. We start with a foothold and an IP range and map what's out there together.",
+  "tags": "#AskAnythingBreakAnything #RedTeamBlueTeam #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 3,
+  "dow": "Tue",
+  "date": "Jan 19",
+  "title": "Python for Security I",
+  "caption": "Scripting basics with security exercises: parsing logs, checking ports, automating the boring parts. Python experience not required.",
+  "tags": "#Python #InfoSec #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 4,
+  "dow": "Thu",
+  "date": "Jan 21",
+  "title": "SECCDC Qualifier 101",
+  "caption": "Everything you need before the SECCDC qualifier: format, scoring, and the blue-team packet that describes the company you'll defend. Roster and captains set tonight.",
+  "tags": "#SECCDC #CCDC #BlueTeam #CofCCougars"
+ },
+ {
+  "n": 5,
+  "dow": "Tue",
+  "date": "Jan 26",
+  "title": "Git & Defender Scripting",
+  "caption": "Version control for security work: branches, pull requests, and automated configuration checks across the range.",
+  "tags": "#Git #DefenderScripting #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 6,
+  "dow": "Thu",
+  "date": "Jan 28",
+  "title": "Hardening Sprint",
+  "caption": "Accounts, services, permissions — timed hardening of range hosts, scored CCDC-style. Bring your fastest checklist.",
+  "tags": "#HostHardening #CCDC #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 7,
+  "dow": "Tue",
+  "date": "Feb 2",
+  "title": "Core Services Lab: DNS, Web & Mail",
+  "caption": "DNS, web, and mail: the three services CCDC teams defend most. We stand them up, then lock them down, on the clock.",
+  "tags": "#DNSSecurity #WebSecurity #CCDC #CofCCougars"
+ },
+ {
+  "n": 8,
+  "dow": "Thu",
+  "date": "Feb 4",
+  "title": "Incident Response Drill",
+  "caption": "Detect, contain, recover — while helpdesk tickets pile up. Incident response under time pressure, on the range.",
+  "tags": "#IncidentResponse #BlueTeam #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 9,
+  "dow": "Tue",
+  "date": "Feb 9",
+  "title": "SECCDC Debrief & Lessons Learned",
+  "caption": "Team review of the SECCDC qualifier — what worked, what didn't, and what carries into PCDC prep. Qualifier date TBA: if the event lands Feb 13-14, this session becomes final prep instead. Open to all members and alumni.",
+  "tags": "#SECCDC #LessonsLearned #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 10,
+  "dow": "Thu",
+  "date": "Feb 11",
+  "title": "Open Range Session",
+  "caption": "New targets and services on the club range — come explore, or ask us to break something specific. If the SECCDC qualifier is this weekend, we switch to final prep and team logistics instead.",
+  "tags": "#CyberRange #HandsOnLearning #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 11,
+  "dow": "Tue",
+  "date": "Feb 16",
+  "title": "Web Application Security Lab",
+  "caption": "Attack and defend a web/database stack on the range — building on fall's web server weeks.",
+  "tags": "#WebAppSecurity #AppSec #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 12,
+  "dow": "Thu",
+  "date": "Feb 18",
+  "title": "Monitoring & Detection on the Range",
+  "caption": "SIEM and EDR in practice: spotting intrusions live on the range. Never read a SIEM log? This is the night to start.",
+  "tags": "#SIEM #DetectionEngineering #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 13,
+  "dow": "Tue",
+  "date": "Feb 23",
+  "title": "Python Security Tool Build",
+  "caption": "Team project kickoff: we're building a small security tool for the club — log analyzer, port scanner, or hardening checker. You pick the lane.",
+  "tags": "#Python #BuildTogether #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 14,
+  "dow": "Thu",
+  "date": "Feb 25",
+  "title": "Shell Automation for Defenders",
+  "caption": "Bash and PowerShell checks and log collection you can run on every host. Kept light this week with finals around the corner.",
+  "tags": "#Bash #PowerShell #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 15,
+  "dow": "Tue",
+  "date": "Mar 9",
+  "title": "PCDC Prep Kickoff",
+  "caption": "PCDC is April 10-12 at Trident Technical College. Roster, goals, and a rebuilt range baseline to train on.",
+  "tags": "#PCDC #CyberDefense #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 16,
+  "dow": "Thu",
+  "date": "Mar 11",
+  "title": "Ask Anything, Break Anything II",
+  "caption": "Round two on the improved range — new scenarios, same open-door attitude. Questions welcome, breaks encouraged.",
+  "tags": "#AskAnythingBreakAnything #CyberRange #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 17,
+  "dow": "Tue",
+  "date": "Mar 16",
+  "title": "Active Directory Security Deep-Dive",
+  "caption": "Attack paths, GPO auditing, and tiered administration — Active Directory security on the range, building on fall's intro.",
+  "tags": "#ActiveDirectory #IdentitySecurity #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 18,
+  "dow": "Thu",
+  "date": "Mar 18",
+  "title": "Forensics Lab",
+  "caption": "Triaging a compromised range host: logs, memory, and timeline analysis. Bring your curiosity and your questions.",
+  "tags": "#DigitalForensics #DFIR #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 19,
+  "dow": "Tue",
+  "date": "Mar 23",
+  "title": "Security Tool Demo & Retro",
+  "caption": "Teams demo the security tools built since February, and we retro on what worked. Project open to any member.",
+  "tags": "#BuildTogether #Python #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 20,
+  "dow": "Thu",
+  "date": "Mar 25",
+  "title": "OSINT & Threat Intel Fundamentals",
+  "caption": "Open-source intelligence and threat intelligence basics — no experience needed, just curiosity.",
+  "tags": "#OSINT #ThreatIntel #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 21,
+  "dow": "Tue",
+  "date": "Mar 30",
+  "title": "Mock CCDC I: Setup Phase",
+  "caption": "Full practice run on the range: harden, configure, and document under time pressure. PCDC prep gets real tonight.",
+  "tags": "#MockCCDC #PCDC #BlueTeam #CofCCougars"
+ },
+ {
+  "n": 22,
+  "dow": "Thu",
+  "date": "Apr 1",
+  "title": "Mock CCDC II: Defense Phase",
+  "caption": "Defend the network, work the tickets, hunt the intrusions — with alumni reviewers scoring our runs.",
+  "tags": "#MockCCDC #IncidentResponse #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 23,
+  "dow": "Tue",
+  "date": "Apr 6",
+  "title": "Mock Post-Mortem & Lane Sessions",
+  "caption": "Review the mock results, then pick a lane: hardening, forensics, or red team. Deep-dive sessions by interest.",
+  "tags": "#MockCCDC #CareerLanes #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 24,
+  "dow": "Thu",
+  "date": "Apr 8",
+  "title": "Final Prep & PCDC Logistics",
+  "caption": "Last prep before PCDC: travel to Trident Tech, schedule, and checklist. The college team competes Sunday, April 11.",
+  "tags": "#PCDC #TridentTech #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 25,
+  "dow": "Tue",
+  "date": "Apr 13",
+  "title": "PCDC Debrief",
+  "caption": "What worked, what didn't, and the lessons we carry into next season. Debrief open to all members and alumni.",
+  "tags": "#PCDC #LessonsLearned #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 26,
+  "dow": "Thu",
+  "date": "Apr 15",
+  "title": "Guest Speaker & Club Social",
+  "caption": "Industry or alumni guest speaker, then a casual social. Snacks provided, questions encouraged.",
+  "tags": "#GuestSpeaker #Community #CofCCougars #CharlestonSC"
+ },
+ {
+  "n": 27,
+  "dow": "Tue",
+  "date": "Apr 20",
+  "title": "End-of-Year Wrap",
+  "caption": "Semester retrospective, officer handoff, and plans for fall 2027. Bring your ideas for next year.",
+  "tags": "#EndOfYear #OfficerHandoff #CofCCougars #LowcountryCyber"
+ },
+ {
+  "n": 28,
+  "dow": "Thu",
+  "date": "Apr 22",
+  "title": "Farewell Social & Range Free-Play",
+  "caption": "Last meeting of the spring: social, snacks, and open range time before classes end. Come say goodbye.",
+  "tags": "#Farewell #CyberRange #CofCCougars #CharlestonSC"
+ }
+]
