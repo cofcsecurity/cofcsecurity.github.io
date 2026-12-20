@@ -1,6 +1,8 @@
 // Hero illustrations for the Spring 2027 meeting graphics.
 // Every function returns SVG markup for a 600x600 viewBox, drawn in palette p:
 //   p.bg  background   p.fg  text colour   p.a1/p.a2/p.a3  accents
+import fs from 'fs';
+const FLAG = 'data:image/svg+xml;base64,' + fs.readFileSync(new URL('./assets/flag-of-south-carolina.svg', import.meta.url)).toString('base64');
 const S = (p, w = 12) => `stroke="${p.a1}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"`;
 const T = (x, y, s, fill, txt, extra = '') =>
   `<text x="${x}" y="${y}" font-family="Menlo, Monaco, monospace" font-size="${s}" font-weight="700" fill="${fill}" ${extra}>${txt}</text>`;
@@ -147,15 +149,13 @@ export const art = {
     ${T(65, 400, 30, p.fg, '212  10.0.4.77')}${T(65, 450, 30, p.fg, ' 31  10.0.4.12')}
     ${rr(65, 480, 22, 30, 3, p.a2)}`,
 
-  // 15 PCDC prep: palmetto + crescent + pin
+  // 15 PCDC prep: the official South Carolina flag (Wikimedia Commons, public domain)
   15: p => `
-    <mask id="m15"><rect width="600" height="600" fill="#fff"/><circle cx="270" cy="210" r="125" fill="#000"/></mask>
-    <circle cx="200" cy="250" r="165" fill="${p.a2}" mask="url(#m15)"/>
-    <path d="M300 545 C310 450 300 380 292 310" stroke="${p.a3}" stroke-width="34" stroke-linecap="round" fill="none"/>
-    ${[-85, -58, -30, 0, 30, 58, 85].map((a, i) => { const r = a * Math.PI / 180, L = 190 - Math.abs(a) * .5, ux = Math.sin(r), uy = -Math.cos(r); return `<path d="M292 305 Q${292 + ux * L * .6} ${305 + uy * L * .6 - 40} ${292 + ux * L} ${305 + uy * L + 20 + Math.abs(a) * .9}" stroke="${p.a1}" stroke-width="22" stroke-linecap="round" fill="none"/>`; }).join('')}
-    ${circ(292, 305, 22, p.a1)}
-    ${rr(150, 545, 300, 18, 9, p.a1, 'opacity=".4"')}
-    <path d="M490 330 C440 330 410 370 410 410 C410 470 490 540 490 540 C490 540 570 470 570 410 C570 370 540 330 490 330Z" fill="${p.fg}"/>${circ(490, 405, 26, p.bg)}`,
+    <g transform="rotate(-4 300 300)">
+      <rect x="40" y="60" width="22" height="500" rx="8" fill="${p.a2}"/>${circ(51, 58, 20, p.a2)}
+      <image x="66" y="130" width="500" height="333" href="${FLAG}" transform="translate(10 12)" opacity=".18" style="filter:brightness(0)"/>
+      <image x="66" y="130" width="500" height="333" href="${FLAG}"/>
+    </g>`,
 
   // 16 AAAB II: roman numeral over broken network
   16: p => `<g opacity=".55">${nodeGraph(p, false, true)}</g>

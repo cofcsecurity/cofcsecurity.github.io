@@ -65,6 +65,7 @@ const M = {
   28: ['dusk', 'stack', 'serif', 'Social', 'Last meeting of the spring. Social, snacks, and open range time.'],
 };
 
+const BLURB = {"1": "Semester plan, team roles, and a first look at the new range.", "2": "One person drives, the room calls the shots. The range is disposable.", "3": "Parse logs, check ports, script the chores. No Python experience needed.", "4": "Format, scoring, and the blue team packet. Roster and captains tonight.", "5": "Branches, pull requests, and config checks across the range.", "6": "Accounts, services, permissions. Timed and scored like CCDC.", "7": "Set up and lock down the three services CCDC teams defend most.", "8": "Find it, contain it, recover. The tickets keep coming.", "9": "What worked, what didn't, and what we take into PCDC prep.", "10": "New targets on the range. Explore, or ask us to break something.", "11": "Attack and defend a web app and database.", "12": "Watch a SIEM and EDR catch an intrusion live.", "13": "Team project: a log analyzer, port scanner, or hardening checker.", "14": "Bash and PowerShell checks and log collection for every host.", "15": "PCDC is Apr 10-12 at Trident Tech. Roster, goals, and a rebuilt range.", "16": "New scenarios, same rules: ask questions, break things.", "17": "Attack paths, GPO auditing, and the tiered admin model.", "18": "Logs, memory, and a timeline from a compromised range host.", "19": "Teams show what they built since February.", "20": "A first look at OSINT and threat intel. No experience needed.", "21": "Harden, configure, and document against the clock.", "22": "Defend the network, answer tickets, hunt intruders. Alumni score it.", "23": "Review the mock, then pick a lane: hardening, forensics, or red team.", "24": "Travel to Trident Tech, the schedule, and the checklist. We compete Sunday.", "25": "What we'll do differently next year. Members and alumni welcome.", "26": "A guest speaker, then snacks and a social.", "27": "Semester recap, officer handoff, and fall 2027 plans.", "28": "Last meeting of the spring. Snacks, social, open range time."};
 const FONT = {
   serif: { f: "Georgia, 'Times New Roman', serif", w: 700, ls: '-0.01em', k: 1 },
   sans: { f: "'Avenir Next Condensed', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif", w: 800, ls: '-0.005em', k: 1.12, tt: 'uppercase' },
@@ -89,16 +90,19 @@ function background(p, W, H, n) {
 }
 
 function html(m, fmt) {
-  const [pk, layout, ff, type, sub] = M[m.n];
+  const [pk, layout, ff, type] = M[m.n];
+  const sub = BLURB[m.n];
   const p = P[pk];
   const [W, H] = FMT[fmt];
   const f = FONT[ff];
   const cover = fmt === 'cover';
   const story = fmt === 'story';
   const pad = cover ? 90 : 72;
+  const tall = !cover && fmt !== 'square';
+  const LH = story ? 120 : fmt === 'square' ? 92 : 104;
   const safeT = story ? 190 : 0, safeB = story ? 230 : 0;
   const len = m.title.length;
-  let ts = cover ? 118 : fmt === 'square' ? 88 : 96;
+  let ts = cover ? 118 : fmt === 'square' ? 88 : 106;
   ts *= f.k * (len > 36 ? .72 : len > 26 ? .84 : 1);
   if (cover && len > 30) ts *= .9;
   const date = new Date(`${m.date} 2027`);
@@ -106,12 +110,12 @@ function html(m, fmt) {
   const day = date.getDate();
   const dowFull = DOW[m.dow];
   const artSvg = `<svg viewBox="0 0 600 600" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">${art[m.n](p)}</svg>`;
-  const pill = (t, solid) => `<span style="display:inline-block;padding:10px 22px;border-radius:99px;font:800 ${cover ? 26 : 24}px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;${solid ? `background:${p.a1};color:${p.dark ? p.bg : '#fff'}` : `border:3px solid ${p.a1};color:${p.dark ? p.a1 : p.a1}`}">${t}</span>`;
+  const pill = (t, solid) => `<span style="display:inline-block;white-space:nowrap;flex:none;padding:10px 22px;border-radius:99px;font:800 ${cover ? 26 : 24}px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;${solid ? `background:${p.a1};color:${p.dark ? p.bg : '#fff'}` : `border:3px solid ${p.a1};color:${p.dark ? p.a1 : p.a1}`}">${t}</span>`;
   const meetingTag = `<span style="display:inline-flex;gap:12px">${pill(`Meeting ${m.n}`, 1)}${pill(type, 0)}</span>`;
   const title = `<h1 style="margin:0;font:${f.w} ${ts}px/1.02 ${f.f};letter-spacing:${f.ls};text-transform:${f.tt || 'none'};color:${p.fg}">${esc(m.title)}</h1>`;
   const rule = `<div style="width:120px;height:8px;border-radius:4px;background:${p.a2};margin:${cover ? 28 : 22}px 0"></div>`;
-  const blurb = `<p style="margin:0;font:500 ${cover ? 38 : 33}px/1.35 'Helvetica Neue',Arial,sans-serif;color:${p.fg};opacity:.82;max-width:${cover ? 900 : 900}px">${esc(sub)}</p>`;
-  const infoCard = (w) => `<div style="background:${p.card};color:${p.cardfg};border-radius:22px;padding:${cover ? '30px 40px' : fmt === 'square' ? '18px 32px' : '26px 36px'};display:flex;gap:${cover ? 56 : 36}px;align-items:center;font:600 ${cover ? 34 : 29}px/1.25 'Helvetica Neue',Arial,sans-serif;${cover ? '' : ''}">
+  const blurb = `<p style="margin:0;font:500 ${cover ? 38 : tall ? 38 : 33}px/1.35 'Helvetica Neue',Arial,sans-serif;color:${p.fg};opacity:.82;max-width:${cover ? 900 : 900}px">${esc(sub)}</p>`;
+  const infoCard = (w) => `<div style="background:${p.card};color:${p.cardfg};border-radius:22px;padding:${cover ? '30px 40px' : fmt === 'square' ? '18px 32px' : '30px 40px'};display:flex;gap:${cover ? 56 : 36}px;align-items:center;font:600 ${cover ? 34 : tall ? 34 : 29}px/1.25 'Helvetica Neue',Arial,sans-serif;${cover ? '' : ''}">
       <div style="text-align:center;border-right:3px solid ${p.cardfg}33;padding-right:${cover ? 48 : 32}px"><div style="font:800 20px/1 'Helvetica Neue';letter-spacing:.16em;opacity:.7">${mon}</div><div style="font:800 ${cover ? 84 : 72}px/1 ${FONT.serif.f}">${day}</div></div>
       <div><div style="font-weight:800">${dowFull}, 5:30–7:30 PM</div><div style="opacity:.8">Simons Center for the Arts, Room 281</div></div>
     </div>`;
@@ -122,33 +126,33 @@ function html(m, fmt) {
   if (cover) {
     body = `<div style="position:absolute;inset:0;padding:${pad}px;display:flex;align-items:stretch">
       <div style="flex:1.15;display:flex;flex-direction:column;justify-content:space-between;z-index:2">
-        ${logo(110)}
+        ${logo(150)}
         <div>${meetingTag}<div style="height:26px"></div>${title}${rule}${blurb}</div>
         ${infoCard()}
       </div>
       <div style="flex:.85;position:relative;margin-right:-30px"><div style="position:absolute;inset:0;padding:10px">${artSvg}</div></div></div>`;
   } else if (layout === 'stack') {
     body = `<div style="position:absolute;inset:0;padding:${pad + safeT}px ${pad}px ${pad + safeB - 20}px;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;justify-content:space-between;align-items:center">${logo(78)}<div>${meetingTag}</div></div>
+      <div style="display:flex;justify-content:space-between;align-items:center">${logo(LH)}<div>${meetingTag}</div></div>
       <div style="flex:1;min-height:0;padding:6px 0">${artSvg}</div>
       <div>${title}${rule}${fmt === 'square' ? '' : blurb}</div>${infoCard()}</div>`;
   } else if (layout === 'banner') {
-    const bh = story ? 660 : fmt === 'square' ? 520 : 560;
+    const bh = story ? 800 : fmt === 'square' ? 520 : 620;
     body = `<div style="position:absolute;left:0;right:0;top:${safeT * .55}px;height:${bh + 40}px;background:${p.fg}${p.dark ? '10' : '0d'};border-bottom:6px solid ${p.a1}"></div>
       <div style="position:absolute;inset:0;padding:${pad + safeT * .6}px ${pad}px ${pad + safeB - 20}px;display:flex;flex-direction:column">
-        <div style="display:flex;justify-content:space-between;align-items:center">${logo(78)}${meetingTag}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center">${logo(LH)}${meetingTag}</div>
         <div style="height:${bh - 130}px;padding:14px 0">${artSvg}</div>
         <div style="margin-top:${story ? 60 : fmt === 'square' ? 26 : 52}px;flex:1">${title}${rule}${fmt === 'square' ? '' : blurb}</div>${infoCard()}</div>`;
   } else if (layout === 'frame') {
-    const d = story ? 780 : fmt === 'square' ? 560 : 660;
+    const d = story ? 860 : fmt === 'square' ? 560 : 700;
     body = `<div style="position:absolute;inset:0;padding:${pad + safeT}px ${pad}px ${pad + safeB - 20}px;display:flex;flex-direction:column;align-items:center;text-align:center">
-      <div style="display:flex;justify-content:space-between;align-items:center;width:100%">${logo(78)}${meetingTag}</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;width:100%">${logo(LH)}${meetingTag}</div>
       <div style="width:${d}px;height:${d}px;border-radius:50%;background:${p.a1}${p.dark ? '22' : '1f'};border:8px solid ${p.a1};margin-top:${fmt === 'square' ? 24 : 40}px;padding:${d * .05}px;box-sizing:border-box;flex:none">${artSvg}</div>
       <div style="margin-top:${fmt === 'square' ? 26 : 40}px;flex:1;display:flex;flex-direction:column;align-items:center">${title}<div style="width:120px;height:8px;border-radius:4px;background:${p.a2};margin:20px 0"></div>${fmt === 'square' ? '' : blurb}</div>${infoCard()}</div>`;
   } else if (layout === 'bigdate') {
     const dz = story ? 330 : fmt === 'square' ? 190 : 270;
     body = `<div style="position:absolute;inset:0;padding:${pad + safeT}px ${pad}px ${pad + safeB - 20}px;display:flex;flex-direction:column;gap:14px">
-      <div style="display:flex;justify-content:space-between;align-items:center">${logo(78)}${meetingTag}</div>
+      <div style="display:flex;justify-content:space-between;align-items:center">${logo(LH)}${meetingTag}</div>
       <div style="display:flex;align-items:flex-end;gap:30px;margin:6px 0 34px;height:${dz * .95}px"><div style="font:800 ${dz}px/.8 ${FONT.serif.f};color:transparent;-webkit-text-stroke:6px ${p.a1}">${day}</div>
         <div style="padding-bottom:12px"><div style="font:800 ${dz * .24}px/1 'Helvetica Neue';letter-spacing:.08em;color:${p.a2 === p.bg ? p.a1 : p.a2}">${mon}</div><div style="font:600 ${dz * .12}px/1.3 'Helvetica Neue';letter-spacing:.2em;color:${p.fg};opacity:.8">${dowFull.toUpperCase()}</div></div></div>
       <div>${title}</div>
@@ -156,9 +160,9 @@ function html(m, fmt) {
       ${fmt === 'square' ? '' : `<div style="margin-bottom:6px">${blurb}</div>`}
       ${footer}</div>`;
   } else { // overlay
-    body = `<div style="position:absolute;left:${W * .14}px;right:${-W * .1}px;top:${H * (story ? .33 : .34)}px;bottom:${H * (story ? .24 : .19)}px;opacity:.95">${artSvg}</div>
+    body = `<div style="position:absolute;left:${W * .1}px;right:${W * .04}px;top:${H * (story ? .45 : fmt === 'square' ? .36 : .45)}px;bottom:${H * (story ? .22 : .2)}px;opacity:.95">${artSvg}</div>
       <div style="position:absolute;inset:0;padding:${pad + safeT}px ${pad}px ${pad + safeB - 20}px;display:flex;flex-direction:column">
-        <div style="display:flex;justify-content:space-between;align-items:center">${logo(78)}${meetingTag}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center">${logo(LH)}${meetingTag}</div>
         <div style="margin-top:${fmt === 'square' ? 34 : 50}px;max-width:${W * .74}px">${title}${rule}${fmt === 'square' ? '' : blurb}</div>
         <div style="flex:1"></div>${infoCard()}<div style="height:22px"></div>${footer}</div>`;
   }
@@ -228,7 +232,7 @@ Unlisted page for hosting Spring 2027 meeting graphics and captions — not link
 
 Core tags used throughout: #CofCCyber #CollegeOfCharleston #Cybersecurity #InfoSec #CyberSecurityClub — paired with a rotating CofC/Charleston tag each post.
 
-Each meeting has four graphics, all carrying the club logo and a one-off illustration and palette: square 1080x1080 (feed), vertical 1080x1350 (4:5 portrait), story 1080x1920 (9:16), and a 1920x1080 Discord event cover (the \`discord-*.png\` files; drop them in the event bot's \`covers/\` folder and map them in \`images.yaml\` by meeting date).
+Each meeting has four graphics with the club logo, its own illustration, and its own colors: square 1080x1080 (feed), vertical 1080x1350 (4:5 portrait), story 1080x1920 (9:16), and a 1920x1080 Discord event cover (the \`discord-*.png\` files). To use a cover, copy it into the event bot's \`covers/\` folder and add its meeting date to \`images.yaml\`.
 
 There is no meeting Mar 2 or Mar 4 (spring break), so no graphic those days. Graphics are generated by \`scripts/spring-2027-graphics/render.mjs\`.
 
